@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: clamp(16px, 5vw, 32px);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0a295b;
+    background: linear-gradient(135deg, #dbeafe, #eef2ff);
+}
+
+.profile-card {
+    width: min(100%, 26.25rem);
+    padding: clamp(24px, 7vw, 36px) clamp(18px, 7vw, 32px) 28px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(30, 64, 175, 0.14);
+    overflow-wrap: anywhere;
+}
+
+.profile-avatar {
+    width: clamp(76px, 22vw, 96px);
+    aspect-ratio: 1;
+    margin: 0 auto 20px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #ffffff;
+    background: #2563eb;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.25);
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: clamp(1.5rem, 6vw, 1.75rem);
+    line-height: 1.2;
+}
+
+.role,
+.location,
+.bio {
+    margin: 0;
+}
+
+.role {
+    color: #2563eb;
+    font-weight: 700;
+}
+
+.location {
+    margin-top: 6px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.bio {
+    margin: 22px 14px;
+    color: #4b5563;
+    line-height: 1.2;
+    font-size: 14px;
+}
+
+.skills {
+    margin: 0 0 26px;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+}
+
+.skills li {
+    padding: 7px 12px;
+    color: #1d4ed8;
+    background: #eff6ff;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.profile-actions a {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 16px;
+    color: #2563eb;
+    background: #ffffff;
+    border: 2px solid #2563eb;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.profile-actions a:hover,
+.profile-actions a:focus-visible {
+    color: #ffffff;
+    background: #2563eb;
+}
+
+.profile-actions a:focus-visible {
+    outline: 3px solid #bfdbfe;
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .profile-card {
+        border-radius: 16px;
+    }
+
+    .profile-actions {
+        flex-direction: column;
+    }
+
+    .profile-actions a {
+        width: 100%;
+    }
+
+    .bio {
+        margin-right: 0;
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 340px) {
+    .skills {
+        gap: 6px;
+    }
+
+    .skills li {
+        padding: 6px 9px;
+        font-size: 12px;
+    }
+}
